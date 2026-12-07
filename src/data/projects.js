@@ -26,11 +26,11 @@ export const projects = [
   {
     week: 4, title: '반응형 프로필 카드', repo: '26-w04-profilecard',
     tools: ['Gemini', 'GitHub Pages'],
-    url: '',
+    url: 'https://jjkjsjjkjsjjkjs-boop.github.io/26-w04-profilecard/',
     code: 'https://github.com/jjkjsjjkjsjjkjs-boop/26-w04-profilecard',
-    summary: '프로필 정보와 SNS 링크, 다크모드 전환을 담은 반응형 프로필 카드',
-    learned: 'AI가 만든 HTML·CSS·JS 코드를 직접 읽어 보고 수정하며 구조를 이해했습니다.',
-    image: '',
+    summary: '프로필 이미지, 한 줄 소개, SNS 링크, 응원하기 버튼을 담은 반응형 프로필 카드',
+    learned: 'AI가 만든 HTML·CSS·JS 코드를 직접 읽어 보고 수정하며 GitHub Pages 배포까지 완료했습니다.',
+    image: 'w04-profilecard.png',
   },
   {
     week: 5, title: '보안회사 웹사이트 (인라인 생성)', repo: '26-w05-web-inline',

@@ -28,13 +28,13 @@
 
 ## 결과물 점검 결과
 
-11개 결과물 저장소와 배포 URL을 직접 점검한 결과 **9개는 정상 접속(HTTP 200)** 되어 스크린샷과 함께 연결했고, **2개는 미배포(404) 상태**여서 `projects.js`의 `url`을 비워 두고 화면에서 "준비 중"으로 표시했습니다.
+11개 결과물 저장소와 배포 URL을 직접 점검한 결과 **10개는 정상 접속(HTTP 200)** 되어 스크린샷과 함께 연결했고, **1개는 미배포(404) 상태**여서 `projects.js`의 `url`을 비워 두고 화면에서 "준비 중"으로 표시했습니다.
 
-- **정상 동작 (9개)**: `26-w04-calculator`, `26-w05-web-inline`, `26-w05-web-plan`, `26-w06-apple`, `26-w06-minesweeper`, `26-w09-diary`, `26-w10-weather`, `26-w11-mobile-otp`, `26-w12-password`
-  - 참고: 9주차 `26-w09-diary`는 Netlify 주소(`26-w09-diary1.netlify.app`)가 401 인증 오류를 반환해, 정상 동작이 확인된 GitHub Pages 주소로 연결했습니다.
-- **미배포 / 보완 필요 (2개 — "준비 중" 표시)**:
-  - `26-w04-profilecard`: 로컬에는 `gh-pages` 브랜치가 있으나 GitHub 원격 저장소에 `main` 브랜치만 푸시되어 있고 Settings → Pages가 비활성화되어 404가 발생합니다. (`gh-pages` 푸시 및 Pages 설정 필요)
-  - `26-w08-todo`: GitHub 원격 저장소에 `gh-pages` 브랜치가 없고 Settings → Pages가 비활성화되어 404가 발생합니다. (`gh-pages` 배포 및 Pages 설정 필요)
+- **정상 접속 (10개)**: `26-w04-calculator`, `26-w04-profilecard`, `26-w05-web-inline`, `26-w05-web-plan`, `26-w06-apple`, `26-w06-minesweeper`, `26-w09-diary`, `26-w10-weather`, `26-w11-mobile-otp`, `26-w12-password`
+  - `26-w04-profilecard`는 초기 점검 시 `gh-pages` 브랜치가 푸시되지 않아 404였으나, 브랜치 푸시 및 Pages 설정을 완료해 정상 연결했습니다.
+  - `26-w09-diary`는 Netlify 주소(`26-w09-diary1.netlify.app`)가 401 오류를 반환해 GitHub Pages 주소로 연결했으며, 화면 접속은 되지만 일기 조회 시 `TypeError: Failed to fetch`가 발생해 Supabase 프로젝트 일시정지(Paused) 여부 복구(Restore)가 필요합니다.
+- **미배포 / 보완 필요 (1개 — "준비 중" 표시)**:
+  - `26-w08-todo`: GitHub 원격 저장소의 `tailwind` 브랜치에는 `index.html`, `script.js`, `style.css`가 있으나 `dev` 브랜치에 병합되지 않았고 `gh-pages` 브랜치 및 Settings → Pages 설정이 없어 404가 발생합니다.
 
 ## 한 학기 회고
 
@@ -45,4 +45,4 @@
 3. **4주차의 나와 지금의 나를 비교하면**:
    - 처음에는 `git commit`과 HTML·CSS·JS 파일 분리조차 낯설었지만, 지금은 React + Vite 프로젝트를 직접 구성하고, `.env`로 비밀 키를 보호하며, Web Crypto API로 브라우저 내부에서 안전하게 암호 연산을 수행하고, GitHub Pages와 Netlify로 직접 빌드·배포까지 할 수 있게 되었습니다.
 4. **앞으로 포트폴리오에 추가하고 싶은 결과물**:
-   - 현재 "준비 중"인 4주차 프로필 카드와 8주차 투두리스트 배포를 마무리해 채워 넣고, 앞으로는 BFF(Backend For Frontend) 프록시 서버를 직접 구축해 비밀 API 키를 안전하게 다루는 풀스택 보안 모니터링 프로젝트도 추가하고 싶습니다.
+   - 현재 "준비 중"인 8주차 투두리스트 배포를 마무리해 채워 넣고, 앞으로는 BFF(Backend For Frontend) 프록시 서버를 직접 구축해 비밀 API 키를 안전하게 다루는 풀스택 보안 모니터링 프로젝트도 추가하고 싶습니다.
